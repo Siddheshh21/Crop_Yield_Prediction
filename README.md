@@ -1,4 +1,4 @@
-# Crop Yield Prediction and Optimization Web Application
+# Crop Yield Prediction
 
 An AI-driven application for predicting crop yields and providing optimization recommendations to farmers.
 
